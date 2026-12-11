@@ -1,37 +1,72 @@
-# Miekri 2.1 — anciennement Plume
+# Miekri 2.1
 
-**Un correcteur gratuit pour écrire en français sur Windows, avec Eira pour relire le contexte.**
+**Miekri corrige le français pendant que tu écris sur Windows. Eira affine la relecture directement sur ton PC.**
 
-**[Installer Miekri avec Eira pour Windows](https://github.com/d4vd97kat/Plume-Downloads/releases/latest/download/Installer-Miekri.exe)** ·
-[Nouveautés de la 2.1](https://github.com/d4vd97kat/Plume-Downloads/releases/tag/v2.1.0) ·
+**[Installer Miekri avec Eira pour Windows](https://github.com/d4vd97kat/Miekri-Downloads/releases/latest/download/Installer-Miekri.exe)** ·
+[Nouveautés de la 2.1](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.1.0) ·
 [Une seule installation](#bien-démarrer)
 
-![Accueil de Miekri : fond bleu nuit, disque central, état de correction et accès Protection, Réglages, Ajustements et Eira.](assets/miekri-accueil.png)
+## L’interface de Miekri 2.1
 
-*Aperçu de la version 2.0 sur un profil de démonstration. Les textes personnels n’apparaissent pas dans cette capture.*
+![Accueil de Miekri 2.1 : l’Éclipse, l’état de la correction et les icônes de navigation en couleur](assets/2.1/accueil.png)
 
-## Écrire comme d’habitude
+Clique sur l’Éclipse pour mettre la correction en pause ou la reprendre. Le mode léger laisse Eira en veille jusqu’à ce que tu en aies besoin.
 
-Miekri peut corriger des coquilles, retrouver une apostrophe, choisir certains
-homophones et accorder les mots en tenant compte de leur contexte. Termine un
-mot par un espace ou une ponctuation et laisse une courte pause pour la relecture.
+<details>
+<summary>Voir Protection, Réglages et Plus</summary>
+
+### Protection
+
+Active ou suspends la correction et choisis les applications dans lesquelles Miekri ne doit pas intervenir.
+
+![Onglet Protection de Miekri 2.1 : état global et choix des applications](assets/2.1/protection.png)
+
+### Réglages
+
+Retrouve les options de correction, le dictionnaire et les raccourcis dans les rubriques à gauche.
+
+![Onglet Réglages de Miekri 2.1 : rubriques à gauche et options de correction](assets/2.1/reglages.png)
+
+### Plus
+
+Ouvre l’Atelier d’écriture pour corriger, reformuler ou ajuster le style de ton texte. Tu y retrouves aussi les statistiques et la présentation d’Eira.
+
+![Onglet Plus de Miekri 2.1 : Atelier d’écriture, Statistiques et À propos d’Eira](assets/2.1/plus.png)
+
+</details>
+
+*Captures de l’application Windows sur un profil de démonstration.*
+
+## Ce que Miekri fait pour toi
+
+### Écris sans te couper dans ton élan
+
+- **Corrige pendant la frappe** dans les applications compatibles : coquilles, accents, apostrophes, ponctuation et majuscules.
+- **Tient compte de la phrase** pour choisir certains homophones, conjuguer les verbes et vérifier les accords. Eira peut relire le contexte quand une correction demande plus qu’un mot.
+- **Adapte la correction à ta façon d’écrire** : protège tes noms et expressions dans le dictionnaire, crée tes abréviations et annule une correction au clavier.
 
 | Tu écris… | Miekri peut corriger… |
 | --- | --- |
 | `Je fais plein de faute d'orthographe` | `Je fais plein de fautes d'orthographe` |
 | `dvenir` | `devenir` |
-| `absollulment` | `absolument` |
+| `Les enfants ramasse les feuille que j’ai jeté` | `Les enfants ramassent les feuilles que j’ai jetées` |
 
-Le registre et les formulations sont conservés : « plein de » reste « plein de ».
-Un nom comme « courage » n’est pas mis au pluriel simplement parce qu’il suit
-une quantité. Les cas non résolus peuvent rester inchangés.
+### Relis un texte avant de l’envoyer
 
-La correction reste imparfaite : elle peut manquer une faute ou se tromper.
-Les exemples sont préparés et ne constituent pas un taux général de précision.
+- **Dans l’Atelier d’écriture**, colle ou écris ton texte, examine les suggestions et choisis celles que tu veux appliquer.
+- **Reformule une sélection** pour la rendre plus claire, plus courte ou plus professionnelle. Miekri te montre la proposition avant de remplacer ton texte.
+
+### Garde la main
+
+- **Pause en un clic** depuis l’Éclipse et choix des applications dans **Protection**.
+- **Mode léger** : Miekri continue de corriger pendant qu’Eira reste disponible à la demande.
+- **Statistiques de session** : vois les corrections appliquées et les mots protégés.
+
+Les exemples illustrent ce que Miekri sait faire ; un cas ambigu ou une phrase qui cumule plusieurs fautes peut rester partiellement corrigé.
 
 ## Bien démarrer
 
-1. Télécharge **[Installer-Miekri.exe](https://github.com/d4vd97kat/Plume-Downloads/releases/latest/download/Installer-Miekri.exe)**.
+1. Télécharge **[Installer-Miekri.exe](https://github.com/d4vd97kat/Miekri-Downloads/releases/latest/download/Installer-Miekri.exe)**.
 2. Ouvre ce fichier, puis clique sur **Installer Miekri et Eira**.
 3. Une fois terminé, clique sur **Ouvrir Miekri**.
 
@@ -57,10 +92,10 @@ peut laisser le correcteur actif près de l’horloge ; son menu permet de le qu
 
 ### Installation manuelle
 
-Les [archives de la release](https://github.com/d4vd97kat/Plume-Downloads/releases/tag/v2.1.0)
-restent disponibles : Miekri-windows-x64.zip pour l’application et
+Les [archives de la release](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.1.0)
+restent disponibles : [Miekri-windows-x64.zip](https://github.com/d4vd97kat/Miekri-Downloads/releases/download/v2.1.0/Miekri-windows-x64.zip) pour l’application et
 Miekri-Eira-Installer-windows-x64.zip pour préparer le modèle séparément.
-Leurs noms historiques sont conservés pour les anciennes mises à jour.
+Un fichier de compatibilité reste disponible pour les anciennes mises à jour.
 L’installateur unique ci-dessus est le parcours recommandé.
 
 ## Tes textes restent sur ton PC
@@ -73,8 +108,8 @@ l’entraînement des modèles fournis.
 ## Mettre à jour une ancienne version
 
 La recherche de mises à jour du logiciel utilise ce dépôt de téléchargements.
-Le nom du ZIP reste compatible avec Plume. Les préférences sont conservées dans
-un dossier séparé des binaires.
+Ouvre **Réglages → Général → Mises à jour** pour rechercher une version plus récente.
+L’installation demande ta confirmation. Les préférences restent dans un dossier séparé.
 
 Si une très ancienne version ne peut pas se mettre à jour automatiquement :
 quitte-la depuis son icône, extrais le nouveau ZIP, puis remplace seulement
@@ -83,7 +118,7 @@ possèdes déjà le pack Eira. Pour Eira, utilise ensuite l’installateur ci-de
 
 ## Un souci ou une idée ?
 
-[Signaler un problème](https://github.com/d4vd97kat/Plume-Downloads/issues/new) :
+[Signaler un problème](https://github.com/d4vd97kat/Miekri-Downloads/issues/new) :
 indique la version, l’application et un exemple inventé avec le résultat attendu.
 Aucun message personnel n’est nécessaire.
 
