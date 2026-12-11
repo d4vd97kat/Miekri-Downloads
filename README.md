@@ -1,14 +1,14 @@
-# Miekri 2.0 — anciennement Plume
+# Miekri 2.1 — anciennement Plume
 
 **Un correcteur gratuit pour écrire en français sur Windows, avec Eira pour relire le contexte.**
 
 **[Installer Miekri avec Eira pour Windows](https://github.com/d4vd97kat/Plume-Downloads/releases/latest/download/Installer-Miekri.exe)** ·
-[Nouveautés de la 2.0](Notes-de-version-2.0.md) ·
+[Nouveautés de la 2.1](https://github.com/d4vd97kat/Plume-Downloads/releases/tag/v2.1.0) ·
 [Une seule installation](#bien-démarrer)
 
 ![Accueil de Miekri : fond bleu nuit, disque central, état de correction et accès Protection, Réglages, Ajustements et Eira.](assets/miekri-accueil.png)
 
-*Aperçu sur un profil de démonstration. Les textes personnels n’apparaissent pas dans cette capture.*
+*Aperçu de la version 2.0 sur un profil de démonstration. Les textes personnels n’apparaissent pas dans cette capture.*
 
 ## Écrire comme d’habitude
 
@@ -57,7 +57,7 @@ peut laisser le correcteur actif près de l’horloge ; son menu permet de le qu
 
 ### Installation manuelle
 
-Les [archives de la release](https://github.com/d4vd97kat/Plume-Downloads/releases/tag/v2.0.0)
+Les [archives de la release](https://github.com/d4vd97kat/Plume-Downloads/releases/tag/v2.1.0)
 restent disponibles : Plume-windows-x64.zip pour l’application et
 Miekri-Eira-Installer-windows-x64.zip pour préparer le modèle séparément.
 Leurs noms historiques sont conservés pour les anciennes mises à jour.
