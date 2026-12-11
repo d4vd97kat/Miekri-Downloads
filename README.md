@@ -58,7 +58,7 @@ peut laisser le correcteur actif près de l’horloge ; son menu permet de le qu
 ### Installation manuelle
 
 Les [archives de la release](https://github.com/d4vd97kat/Plume-Downloads/releases/tag/v2.1.0)
-restent disponibles : Plume-windows-x64.zip pour l’application et
+restent disponibles : Miekri-windows-x64.zip pour l’application et
 Miekri-Eira-Installer-windows-x64.zip pour préparer le modèle séparément.
 Leurs noms historiques sont conservés pour les anciennes mises à jour.
 L’installateur unique ci-dessus est le parcours recommandé.
