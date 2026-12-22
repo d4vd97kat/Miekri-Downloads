@@ -1,19 +1,22 @@
-# Miekri 2.1
+# Miekri
 
 **Miekri corrige le français pendant que tu écris sur Windows. Eira affine la relecture directement sur ton PC.**
 
-**[Installer Miekri avec Eira pour Windows](https://github.com/d4vd97kat/Miekri-Downloads/releases/latest/download/Installer-Miekri.exe)** ·
+**[Installer la version stable 2.1 avec Eira](https://github.com/d4vd97kat/Miekri-Downloads/releases/latest/download/Installer-Miekri.exe)** ·
+**[Découvrir la préversion 2.2](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.2.0)** ·
 [Nouveautés de la 2.1](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.1.0) ·
 [Une seule installation](#bien-démarrer)
 
 ## Miekri 2.2 : une nouvelle génération du correcteur
 
-La version 2.2 est compilée ; sa migration depuis la version précédente et son installation publique sont en cours de validation.
+**La préversion 2.2 est disponible !** La migration depuis la 2.1, le retour arrière et le mécanisme d’installation propre ont été validés. Elle est réservée aux essais volontaires, sans mise à jour automatique des utilisateurs de la 2.1.
+
+[ Télécharger l’installateur 2.2 en préversion](https://github.com/d4vd97kat/Miekri-Downloads/releases/download/v2.2.0/Installer-Miekri.exe) · [Notes de version et limites connues](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.2.0)
 
 ### Plus fluide, plus réactif
 
 - **Interface Rust + Slint** : fenêtre redimensionnable aux angles arrondis, accueil animé avec Éclipse et étoiles, boutons sans contours, navigation Protection / Réglages / Plus.
-- **Réglages ergonomiques** : interrupteurs, raccourcis personnalisables par appui sur les touches, protection par application, lancement avec Windows et options de démarrage.
+- **Réglages ergonomiques** : interrupteurs, lancement avec Windows et options de démarrage. Certaines options avancées, dont les raccourcis et la protection par application, restent accessibles via l’interface de secours.
 - **Coordinateur natif Rust** : synchronisation de Miekri et Eira, annulation des corrections devenues obsolètes, gestion des conflits, priorités et mise en veille.
 - **Moteur hybride Rust + Python** : recherche lexicale plus rapide, classement des suggestions, gestion de la saisie et communication locale entre composants. Eira conserve Python pour l’analyse linguistique.
 
@@ -30,9 +33,9 @@ La version 2.2 est compilée ; sa migration depuis la version précédente et so
 
 - Le traitement des textes reste local, sans compte ni service de correction distant.
 - Eira peut rester en veille pour limiter la mémoire utilisée et être réveillée à la demande.
-- Une intégration Brave expérimentale vise à préserver le texte lorsque la vitesse de frappe change. L’extension locale est actuellement limitée au champ de rédaction de ChatGPT et doit être activée par l’utilisateur. Elle ne constitue pas encore une extension de correction universelle pour Brave.
+- Une intégration Brave expérimentale vise à préserver le texte lorsque la vitesse de frappe change. L’extension locale, non incluse dans cette préversion, est limitée au champ de rédaction de ChatGPT. La correction automatique par simulation de frappe dans Brave est désactivée pour éviter de perturber la saisie.
 
-**Disponibilité :** la version stable téléchargeable reste Miekri 2.1. Les captures ci-dessous représentent cette version ; la 2.2 sera diffusée après validation de la mise à jour et de l’installation. Une correction parfaite de toutes les phrases n’est pas garantie.
+**Disponibilité :** la version stable reste Miekri 2.1 ; la 2.2 est une préversion publique. Les captures ci-dessous représentent la 2.1. La mise à jour directe depuis Slint et l’intégration Brave restent à finaliser. Une correction parfaite de toutes les phrases n’est pas garantie.
 
 ## L’interface de Miekri 2.1
 
