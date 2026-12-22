@@ -6,20 +6,33 @@
 [Nouveautés de la 2.1](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.1.0) ·
 [Une seule installation](#bien-démarrer)
 
-## La prochaine version : Miekri évolue
+## Miekri 2.2 : une nouvelle génération du correcteur
 
-Une nouvelle génération de Miekri est en cours de validation sur Windows. Voici les changements déjà réalisés dans la version de développement :
+La version 2.2 est compilée ; sa migration depuis la version précédente et son installation publique sont en cours de validation.
 
-- **Interface repensée en Rust + Slint** : navigation plus fluide, fenêtre redimensionnable, Éclipse animée sur l’ensemble de l’accueil et réglages remaniés.
-- **Un coordinateur natif** pour synchroniser Miekri et Eira, écarter les corrections devenues obsolètes et gérer la mise en veille du modèle.
-- **Recherche lexicale accélérée** : plusieurs opérations de dictionnaire, de classement et de recherche de mots proches sont désormais prises en charge en Rust.
-- **Corrections françaises plus contextuelles** : accords en chaîne, homophones, conjugaisons, infinitifs et accents. Par exemple, « les garçons était content de retrouvé leurs amis » devient « Les garçons étaient contents de retrouver leurs amis. »
-- **Moins de corrections abusives** : meilleure distinction entre nom propre et mot courant, protection des phrases déjà justes et liste de noms simplifiée, personnalisable.
-- **Intégration Brave expérimentale** : une extension locale à activer par onglet permet de tester une correction plus sûre dans le champ de rédaction de ChatGPT.
+### Plus fluide, plus réactif
 
-Eira reste en Python pour le moteur linguistique. Le traitement des textes reste local.
+- **Interface Rust + Slint** : fenêtre redimensionnable aux angles arrondis, accueil animé avec Éclipse et étoiles, boutons sans contours, navigation Protection / Réglages / Plus.
+- **Réglages ergonomiques** : interrupteurs, raccourcis personnalisables par appui sur les touches, protection par application, lancement avec Windows et options de démarrage.
+- **Coordinateur natif Rust** : synchronisation de Miekri et Eira, annulation des corrections devenues obsolètes, gestion des conflits, priorités et mise en veille.
+- **Moteur hybride Rust + Python** : recherche lexicale plus rapide, classement des suggestions, gestion de la saisie et communication locale entre composants. Eira conserve Python pour l’analyse linguistique.
 
-**Disponibilité :** ces nouveautés sont encore en cours de qualification avant distribution. L’installateur stable et les captures ci-dessous correspondent toujours à la version 2.1 ; les nouveaux fichiers n’ont pas encore été diffusés aux utilisateurs.
+### Une correction française plus attentive au sens
+
+- Accords de genre et de nombre, accords en chaîne, accords sujet-verbe et participes passés.
+- Conjugaison, infinitifs, accents, apostrophes, ponctuation, majuscules et homophones en contexte.
+- Meilleure prise en compte des phrases contenant plusieurs fautes et des ambiguïtés : une phrase déjà correcte ne doit pas être altérée.
+- Dictionnaire des noms propres recentré sur les noms courants ; tu peux ajouter tes propres noms et expressions.
+- Préférences personnelles, abréviations, corrections refusées et arbitrage entre les propositions de Miekri et Eira.
+- Atelier d’écriture : suggestions, relecture locale et reformulation plus claire, plus courte ou plus professionnelle, à valider avant remplacement.
+
+### Confidentialité et intégration Windows
+
+- Le traitement des textes reste local, sans compte ni service de correction distant.
+- Eira peut rester en veille pour limiter la mémoire utilisée et être réveillée à la demande.
+- Une intégration Brave expérimentale vise à préserver le texte lorsque la vitesse de frappe change. L’extension locale est actuellement limitée au champ de rédaction de ChatGPT et doit être activée par l’utilisateur. Elle ne constitue pas encore une extension de correction universelle pour Brave.
+
+**Disponibilité :** la version stable téléchargeable reste Miekri 2.1. Les captures ci-dessous représentent cette version ; la 2.2 sera diffusée après validation de la mise à jour et de l’installation. Une correction parfaite de toutes les phrases n’est pas garantie.
 
 ## L’interface de Miekri 2.1
 
