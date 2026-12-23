@@ -2,21 +2,21 @@
 
 **Miekri corrige le français pendant que tu écris sur Windows. Eira affine la relecture directement sur ton PC.**
 
-**[Installer la version stable 2.1 avec Eira](https://github.com/d4vd97kat/Miekri-Downloads/releases/latest/download/Installer-Miekri.exe)** ·
-**[Découvrir la préversion 2.2](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.2.0)** ·
+**[Installer la version stable 2.2.1 avec Eira](https://github.com/d4vd97kat/Miekri-Downloads/releases/latest/download/Installer-Miekri.exe)** ·
+**[Nouveautés de la 2.2.1](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.2.1)** ·
 [Nouveautés de la 2.1](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.1.0) ·
 [Une seule installation](#bien-démarrer)
 
-## Miekri 2.2 : une nouvelle génération du correcteur
+## Miekri 2.2.1 : une nouvelle génération du correcteur
 
-**La préversion 2.2 est disponible !** La migration depuis la 2.1, le retour arrière et le mécanisme d’installation propre ont été validés. Elle est réservée aux essais volontaires, sans mise à jour automatique des utilisateurs de la 2.1.
+**La version stable 2.2.1 est disponible !** Les migrations depuis les versions 2.1 et 2.2.0, les restaurations en cas d’échec et l’installation propre ont été vérifiées dans un environnement Windows isolé.
 
-[ Télécharger l’installateur 2.2 en préversion](https://github.com/d4vd97kat/Miekri-Downloads/releases/download/v2.2.0/Installer-Miekri.exe) · [Notes de version et limites connues](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.2.0)
+[Télécharger l’installateur 2.2.1](https://github.com/d4vd97kat/Miekri-Downloads/releases/download/v2.2.1/Installer-Miekri.exe) · [Notes de version et limites connues](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.2.1)
 
 ### Plus fluide, plus réactif
 
 - **Interface Rust + Slint** : fenêtre redimensionnable aux angles arrondis, accueil animé avec Éclipse et étoiles, boutons sans contours, navigation Protection / Réglages / Plus.
-- **Réglages ergonomiques** : interrupteurs, lancement avec Windows et options de démarrage. Certaines options avancées, dont les raccourcis et la protection par application, restent accessibles via l’interface de secours.
+- **Réglages ergonomiques** : interrupteurs, lancement avec Windows et options de démarrage. Les mots protégés, les abréviations et les exclusions sont modifiables depuis Slint. Les raccourcis personnalisés sont actifs au prochain redémarrage du moteur.
 - **Coordinateur natif Rust** : synchronisation de Miekri et Eira, annulation des corrections devenues obsolètes, gestion des conflits, priorités et mise en veille.
 - **Moteur hybride Rust + Python** : recherche lexicale plus rapide, classement des suggestions, gestion de la saisie et communication locale entre composants. Eira conserve Python pour l’analyse linguistique.
 
@@ -33,13 +33,13 @@
 
 - Le traitement des textes reste local, sans compte ni service de correction distant.
 - Eira peut rester en veille pour limiter la mémoire utilisée et être réveillée à la demande.
-- Une intégration Brave expérimentale vise à préserver le texte lorsque la vitesse de frappe change. L’extension locale, non incluse dans cette préversion, est limitée au champ de rédaction de ChatGPT. La correction automatique par simulation de frappe dans Brave est désactivée pour éviter de perturber la saisie.
+- Une intégration Brave expérimentale, fournie avec le logiciel, vise à préserver le texte lorsque la vitesse de frappe change. Elle est volontaire : dans **Réglages → Général**, connecte Brave, puis charge manuellement l’extension locale indiquée. Elle corrige le champ de rédaction de ChatGPT activé ou un champ de texte ordinaire explicitement sélectionné sur un site HTTPS compatible. Les champs sensibles et les éditeurs non compatibles sont exclus. La correction par simulation de frappe dans Brave reste désactivée pour éviter de perturber la saisie.
 
-**Disponibilité :** la version stable reste Miekri 2.1 ; la 2.2 est une préversion publique. Les captures ci-dessous représentent la 2.1. La mise à jour directe depuis Slint et l’intégration Brave restent à finaliser. Une correction parfaite de toutes les phrases n’est pas garantie.
+**À savoir :** L’intégration Brave reste expérimentale et la prise en charge complète de Word n’est pas garantie. Une correction parfaite de toutes les phrases n’est pas garantie.
 
-## L’interface de Miekri 2.1
+## L’interface de Miekri 2.1.1
 
-![Accueil de Miekri 2.1 : l’Éclipse, l’état de la correction et les icônes de navigation en couleur](assets/2.1/accueil.png)
+![Accueil de Miekri 2.2.1 : l’Éclipse, l’état de la correction et la navigation en bas](assets/2.2.1/accueil.png)
 
 Clique sur l’Éclipse pour mettre la correction en pause ou la reprendre. Le mode léger laisse Eira en veille jusqu’à ce que tu en aies besoin.
 
@@ -50,19 +50,21 @@ Clique sur l’Éclipse pour mettre la correction en pause ou la reprendre. Le m
 
 Active ou suspends la correction et choisis les applications dans lesquelles Miekri ne doit pas intervenir.
 
-![Onglet Protection de Miekri 2.1 : état global et choix des applications](assets/2.1/protection.png)
+![Onglet Protection de Miekri 2.2.1 : état global et choix des applications](assets/2.2.1/protection.png)
 
 ### Réglages
 
 Retrouve les options de correction, le dictionnaire et les raccourcis dans les rubriques à gauche.
 
-![Onglet Réglages de Miekri 2.1 : rubriques à gauche et options de correction](assets/2.1/reglages.png)
+![Onglet Réglages de Miekri 2.2.1 : rubriques à gauche et options de correction](assets/2.2.1/reglages.png)
+
+![Options générales et mises à jour](assets/2.2.1/reglages-general.png)
 
 ### Plus
 
 Ouvre l’Atelier d’écriture pour corriger, reformuler ou ajuster le style de ton texte. Tu y retrouves aussi les statistiques et la présentation d’Eira.
 
-![Onglet Plus de Miekri 2.1 : Atelier d’écriture, Statistiques et À propos d’Eira](assets/2.1/plus.png)
+![Onglet Plus de Miekri 2.2.1 : Atelier d’écriture, Statistiques et À propos d’Eira](assets/2.2.1/plus.png)
 
 </details>
 
@@ -123,8 +125,8 @@ peut laisser le correcteur actif près de l’horloge ; son menu permet de le qu
 
 ### Installation manuelle
 
-Les [archives de la release](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.1.0)
-restent disponibles : [Miekri-windows-x64.zip](https://github.com/d4vd97kat/Miekri-Downloads/releases/download/v2.1.0/Miekri-windows-x64.zip) pour l’application et
+Les [archives de la release](https://github.com/d4vd97kat/Miekri-Downloads/releases/tag/v2.2.1)
+restent disponibles : [Miekri-windows-x64.zip](https://github.com/d4vd97kat/Miekri-Downloads/releases/download/v2.2.1/Miekri-windows-x64.zip) pour l’application et
 Miekri-Eira-Installer-windows-x64.zip pour préparer le modèle séparément.
 Un fichier de compatibilité reste disponible pour les anciennes mises à jour.
 L’installateur unique ci-dessus est le parcours recommandé.
@@ -139,13 +141,10 @@ l’entraînement des modèles fournis.
 ## Mettre à jour une ancienne version
 
 La recherche de mises à jour du logiciel utilise ce dépôt de téléchargements.
-Ouvre **Réglages → Général → Mises à jour** pour rechercher une version plus récente.
+Dans la 2.2.1, ouvre **Réglages → Général → Rechercher et installer une mise à jour**. Sur les anciennes versions, utilise le menu de mise à jour existant.
 L’installation demande ta confirmation. Les préférences restent dans un dossier séparé.
 
-Si une très ancienne version ne peut pas se mettre à jour automatiquement :
-quitte-la depuis son icône, extrais le nouveau ZIP, puis remplace seulement
-**Plume.exe** et **_internal** dans ton installation. Conserve **models** si tu
-possèdes déjà le pack Eira. Pour Eira, utilise ensuite l’installateur ci-dessus.
+Si une ancienne installation ne peut pas se mettre automatiquement à jour, utilise l'installateur recommandé ci-dessus. Il vérifie et sauvegarde l'installation existante.
 
 ## Un souci ou une idée ?
 
@@ -157,3 +156,4 @@ Pour soutenir le projet : [PayPal](https://paypal.me/davidbavol).
 
 Ce dépôt public contient les téléchargements, les notes et les captures.
 Le code de développement est conservé dans un dépôt privé.
+
